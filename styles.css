@@ -1,0 +1,72 @@
+:root{--terracotta:#b4573a;--olive:#6b6d3c;--cream:#faf4ec;--sand:#efe3d3;--card:#f5ece1;--fg:#3a2e26;--muted:#6d5f55;--border:#e0cbb5}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--cream);color:var(--fg);font-family:Inter,system-ui,sans-serif;line-height:1.5}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}
+.container{max-width:72rem;margin:0 auto;padding:0 1.5rem}
+.muted{color:var(--muted)}
+.eyebrow{font-size:.75rem;font-weight:500;text-transform:uppercase;letter-spacing:.25em;color:var(--olive)}
+.rule{height:1px;width:66%;background:rgba(180,87,58,.4);margin-top:.5rem}.rule.short{width:8rem;margin-top:1.5rem}
+/* hero */
+.hero{overflow:hidden}
+.hero-grid{display:grid;gap:2rem;align-items:end;padding-top:3rem}
+.hero-text{padding-bottom:3rem}
+.brand{display:flex;align-items:center;gap:1rem}.leaf{font-size:2rem;color:var(--olive)}
+.brand-name{font-size:.875rem;letter-spacing:.3em;opacity:.8}.brand-line{flex:1;height:1px;background:rgba(180,87,58,.5)}
+.hero h1{margin-top:2rem;font-size:3.75rem;line-height:.9;text-transform:uppercase;color:var(--terracotta)}
+.script{margin-top:1.5rem;font-family:Allura,cursive;font-size:2.5rem;line-height:1.2;opacity:.8}
+.name{margin-top:2.5rem;font-size:2.5rem;text-transform:uppercase;color:var(--terracotta)}
+.title{margin-top:.5rem}.intro{margin-top:1rem;max-width:28rem;font-size:.875rem}
+.hero-photo{position:relative;align-self:end}
+.sand-circle{position:absolute;right:-6rem;top:-2.5rem;width:115%;aspect-ratio:1;border-radius:50%;background:var(--sand)}
+.hero-photo img{position:relative;margin:0 auto;width:100%;max-width:28rem;height:auto;border-radius:2rem 2rem 0 0;-webkit-mask-image:linear-gradient(to bottom,#000 85%,transparent);mask-image:linear-gradient(to bottom,#000 85%,transparent)}
+/* bands */
+.band{background:var(--card);border-top:1px solid var(--border)}
+.two-col,.three-col{display:grid;gap:3rem;padding-top:4rem;padding-bottom:4rem}
+.section-title{margin-top:.5rem;font-size:2.5rem;text-transform:uppercase;color:var(--terracotta)}
+.section-title.olive{color:var(--olive)}.section-title small{font-size:1.9rem}
+.list{margin-top:2rem}.list>*+*{border-top:1px solid var(--border)}
+.project{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1.5rem;align-items:center;padding:1.25rem 0}
+.project h3{font-family:Inter,sans-serif;font-size:.875rem;font-weight:600;text-transform:uppercase;letter-spacing:.03em;color:var(--terracotta)}
+.project p{margin-top:.25rem;font-size:.875rem}
+.project a{display:inline-block;margin-top:.5rem;font-size:.875rem;font-weight:500;color:var(--terracotta)}
+.project img{width:11rem;height:7rem;object-fit:cover;border-radius:.75rem;box-shadow:0 1px 3px rgba(0,0,0,.1)}
+.service{display:flex;align-items:center;gap:1.5rem;padding:1.5rem 0}
+.service h3{font-size:1.25rem}.service p{margin-top:.25rem;font-size:.875rem}
+.icon{flex-shrink:0;display:grid;place-items:center;width:4rem;height:4rem;border-radius:50%;color:#fff;font-size:1.4rem;font-weight:600}
+.bg-olive{background:var(--olive)}.bg-terracotta{background:var(--terracotta)}
+/* experience */
+.section{padding-top:4rem;padding-bottom:4rem}
+.exp-grid{margin-top:2.5rem;display:grid;gap:2.5rem}
+.exp{border-left:2px solid rgba(180,87,58,.4);padding-left:1.5rem}
+.years{font-size:.75rem;font-weight:500;text-transform:uppercase;letter-spacing:.1em;color:var(--olive)}
+.exp h3{margin-top:.25rem;font-size:1.5rem}
+.exp ul{list-style:none;margin-top:.75rem;font-size:.875rem;color:var(--muted)}.exp li+li{margin-top:.5rem}
+/* skills */
+.small-title{margin-top:.5rem;font-size:1.9rem;text-transform:uppercase;color:var(--olive)}
+dl{margin-top:1.5rem;font-size:.875rem}dt{font-weight:600;color:var(--terracotta)}dd{color:var(--muted);margin-bottom:1rem}
+.langs{list-style:none;margin-top:1.5rem;font-size:.875rem}
+.langs li{display:flex;justify-content:space-between;border-bottom:1px solid var(--border);padding-bottom:.5rem;margin-bottom:.5rem}
+.langs li span:last-child{color:var(--muted)}
+/* quote */
+.quote{background:var(--sand)}
+.quote-grid{display:grid;gap:2rem;align-items:center;padding-top:3rem;padding-bottom:3rem}
+.quote-text{display:flex;gap:1.5rem}
+.mark{font-family:"Cormorant Garamond",serif;font-size:6rem;line-height:1;color:var(--terracotta)}
+.quote-text p{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.6rem;line-height:1.6}
+.quote img{display:none;width:100%;border-radius:.75rem;object-fit:cover}
+/* footer */
+footer{background:var(--terracotta);color:#fdf8f2}
+.footer-grid{display:grid;gap:2.5rem;padding-top:3rem;padding-bottom:3rem}
+.lc{font-family:"Cormorant Garamond",serif;font-size:1.5rem;text-transform:uppercase}
+.together{font-family:"Cormorant Garamond",serif;font-size:3rem;text-transform:uppercase;line-height:1.1}
+.tiny{margin-top:.75rem;font-size:.75rem;opacity:.9}
+.contact{list-style:none;font-size:.875rem}.contact li+li{margin-top:1rem}.contact a{word-break:break-all}
+.follow{font-size:.875rem;letter-spacing:.25em}
+.socials{display:flex;gap:.75rem;margin-top:1rem}
+.socials a{display:grid;place-items:center;width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid rgba(253,248,242,.7);font-size:.8rem;font-weight:600;transition:.2s}
+.socials a:hover{background:#fdf8f2;color:var(--terracotta);text-decoration:none}
+@media (min-width:640px){.hero h1{font-size:4.5rem}.script{font-size:3rem}.name,.section-title{font-size:3rem}.project img{width:14rem;height:8rem}.quote-text p{font-size:1.9rem}}
+@media (min-width:768px){.hero-grid{grid-template-columns:1.1fr 1fr;padding-top:4rem}.hero-text{padding-bottom:4rem}.exp-grid,.three-col{grid-template-columns:repeat(2,1fr)}.three-col{grid-template-columns:repeat(3,1fr)}.quote-grid{grid-template-columns:1.3fr 1fr}.quote img{display:block}.footer-grid{grid-template-columns:repeat(3,1fr)}.footer-grid>*+*{border-left:1px solid rgba(253,248,242,.3);padding-left:2rem}}
+@media (min-width:1024px){.hero h1{font-size:6rem}.two-col{grid-template-columns:1fr 1fr;gap:0}.col-left{border-right:1px solid rgba(180,87,58,.3);padding-right:3rem}.col-right{padding-left:3rem}}
